@@ -1,0 +1,7 @@
+print("Nama:              Syamsurizal")
+print("Kelas:                   XI RPL 2")
+print("Alamat:                  Gedangan")
+print("Sekolah:                   Antrek")
+print("TTL:    gedangan,12 Desember 2012")
+print("Hobi:                      Gaming")
+print("No HP:                08123456789")
